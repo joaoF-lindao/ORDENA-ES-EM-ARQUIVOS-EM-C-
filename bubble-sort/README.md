@@ -1,33 +1,25 @@
+# Ordenações em Arquivos Binários - C++
 
-# Bubble Sort em Arquivo Binário
+Repositório criado para guardar alguns exercícios de ordenação que estou desenvolvendo durante meus estudos de programação.
 
-Implementação do algoritmo Bubble Sort utilizando C++ e arquivos binários.
+A ideia é praticar os algoritmos e entender como trabalhar com registros armazenados em arquivos binários, fazendo as alterações diretamente no arquivo.
 
-## Conceitos utilizados
+## Algoritmos
 
-- Structs para armazenamento de registros.
-- Manipulação de arquivos binários.
-- Abertura de arquivos com rb+.
-- Leitura de registros utilizando fread.
-- Escrita de registros utilizando fwrite.
-- Posicionamento com fseek.
-- Utilização de ftell.
-- Troca de registros diretamente no arquivo.
+- **Bubble Sort:** compara elementos vizinhos e troca suas posições quando necessário.
+- **Selection Sort:** procura o menor elemento e coloca na posição correta.
+- **Insertion Sort:** organiza os elementos inserindo cada um no lugar certo.
 
-## Funcionamento
+## O que estou praticando
 
-O algoritmo percorre os registros comparando dois produtos vizinhos.
-
-Quando o código do primeiro produto é maior que o código do segundo, os registros são trocados.
-
-Esse processo se repete até que todos os produtos estejam ordenados em ordem crescente.
-
-## Complexidade
-
-- Melhor caso: O(n²).
-- Caso médio: O(n²).
-- Pior caso: O(n²).
+- Structs
+- Arquivos binários
+- `fopen`, `fread` e `fwrite`
+- `fseek` e `ftell`
+- Algoritmos de ordenação
 
 ## Linguagem
 
-- C++
+C++
+
+Projeto desenvolvido como parte dos meus estudos em Sistemas de Informação. Vou adicionando novos algoritmos conforme for praticando.
